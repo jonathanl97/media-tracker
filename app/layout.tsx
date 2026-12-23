@@ -3,6 +3,8 @@ import { Nunito_Sans } from "next/font/google";
 import "./globals.css";
 import NavbarMobile from "./ui/navbar-mobile";
 import NavbarDesktop from "./ui/navbar-desktop";
+import { Suspense } from "react";
+import { NuqsAdapter } from "nuqs/adapters/next/app";
 
 const nunitoSans = Nunito_Sans({
   variable: "--font-nunito-sans",
@@ -19,8 +21,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="en" className={`${nunitoSans.variable} h-full antialiased`}>
       <body className="relative flex min-h-full flex-col">
         <NavbarDesktop />
-        <div className="mb-20 px-6 pt-2 lg:mt-20 lg:mb-0 lg:px-10">
-          {children}
+        <div className="mb-20 h-full px-2 pt-2 lg:mt-20 lg:mb-0 lg:px-10">
+          <Suspense>
+            <NuqsAdapter>{children}</NuqsAdapter>
+          </Suspense>
         </div>
         <NavbarMobile />
       </body>

@@ -1,9 +1,9 @@
 import Image from "next/image";
 import { BookmarkIcon, CheckCircleIcon } from "@heroicons/react/24/outline";
-import {
-  BookmarkIcon as BookmarkIconSolid,
-  CheckCircleIcon as CheckCircleIconSolid,
-} from "@heroicons/react/24/solid";
+//import {
+//  BookmarkIcon as BookmarkIconSolid,
+//  CheckCircleIcon as CheckCircleIconSolid,
+//} from "@heroicons/react/24/solid";
 import Link from "next/link";
 
 //bookmarkslash on hover?

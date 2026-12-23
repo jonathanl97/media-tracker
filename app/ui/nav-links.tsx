@@ -8,7 +8,6 @@ import {
   UserCircleIcon,
   MagnifyingGlassIcon,
   QuestionMarkCircleIcon,
-  InformationCircleIcon,
 } from "@heroicons/react/24/outline";
 import {
   HomeIcon as HomeIconSolid,
@@ -16,9 +15,9 @@ import {
   UserCircleIcon as UserCircleIconSolid,
   MagnifyingGlassIcon as MagnifyingGlassIconSolid,
   QuestionMarkCircleIcon as QuestionMarkCircleIconSolid,
-  InformationCircleIcon as InformationCircleIconSolid,
 } from "@heroicons/react/24/solid";
 import { usePathname } from "next/navigation";
+import { useState } from "react";
 
 const links = [
   { name: "Home", href: "/", icon: HomeIcon, activeIcon: HomeIconSolid },
@@ -75,6 +74,8 @@ export function AboutLink() {
 export default function NavLinks() {
   const pathname = usePathname();
   let LinkIcon: typeof HomeIcon;
+
+  //const [linkIcon, setLinkIcon] = useState<typeof HomeIcon>();
 
   return (
     <>

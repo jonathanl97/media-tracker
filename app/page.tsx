@@ -6,8 +6,6 @@ export const metadata: Metadata = {
   title: "Home",
 };
 
-//className="my-auto flex flex-row items-center text-center"
-
 export default function Page() {
   return (
     <>
